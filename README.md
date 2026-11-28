@@ -1,11 +1,15 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m0in01/m0in01/main/ezgif-850d17c41cc0624d.gif" alt="Animated Banner" width="100%"/>
+  <img src="https://raw.githubusercontent.com/m0in01/m0in01/main/ezgif-56a6973f6209eaaf.gif" alt="Animated Banner" width="100%"/>
 </p>
 
 <h1 align="center">Hi 👋🏻, I'm Moin</h1>
 
 <h3 align="center">Developer & Tech Enthusiast</h3>
+
+<p align="center">
+  <sub>📍<b>Mumbai, India</b></sub>
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&height=60&lines=%3E+Turning+Ideas+Into+Reality;%3E+Building+Breaking+Fixing;%3E+Open+Source+Enthusiast;%3E+Always+Learning+Something+New" alt="Typing SVG"/>
@@ -32,6 +36,7 @@ Not an expert at everything, just someone who refuses to stop learning.
 <p align="center">
 <a href="https://github.com/m0in01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.instagram.com/m0in.01/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="mailto:m0in.00000000001@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 <h2 align="center">💻 Tech Stack</h2>
@@ -78,9 +83,9 @@ Not an expert at everything, just someone who refuses to stop learning.
 <h2 align="center">⌘ Quote</h2>
 
 <p align="center">
-  <em>"The impediment to action advances action. What stands in the way becomes the way."</em>
+  <em>"GUN rhymes with FUN for a reason , stranger ! "</em>
   <br>
-  <sub>Marcus Aurelius</sub>
+  <sub>Merchant ~ </sub>
 </p>
 
 <div align="center">
